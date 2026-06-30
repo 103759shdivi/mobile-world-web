@@ -1,0 +1,32 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="caseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#f5f3ff"/>
+  <!-- Phone case main body -->
+  <rect x="240" y="80" width="320" height="440" rx="48" fill="url(#caseGrad)" stroke="#7c3aed" stroke-width="4"/>
+  <!-- Glossy highlight on top -->
+  <ellipse cx="400" cy="140" rx="130" ry="60" fill="#c4b5fd" opacity="0.4"/>
+  <!-- Screen cutout area -->
+  <rect x="280" y="130" width="240" height="300" rx="36" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2" opacity="0.7"/>
+  <!-- Camera hole -->
+  <circle cx="320" cy="160" r="24" fill="#1f2937" stroke="#7c3aed" stroke-width="2"/>
+  <circle cx="320" cy="160" r="18" fill="#111827"/>
+  <circle cx="320" cy="160" r="12" fill="#64748b"/>
+  <!-- Texture pattern -->
+  <g opacity="0.3">
+    <circle cx="300" cy="250" r="3" fill="#1f2937"/>
+    <circle cx="350" cy="280" r="3" fill="#1f2937"/>
+    <circle cx="420" cy="260" r="3" fill="#1f2937"/>
+    <circle cx="480" cy="300" r="3" fill="#1f2937"/>
+    <circle cx="360" cy="350" r="3" fill="#1f2937"/>
+  </g>
+  <!-- Text/branding area -->
+  <text x="400" y="420" font-size="20" fill="#6b21a8" font-family="Arial" text-anchor="middle" font-weight="bold">Premium Case</text>
+  <!-- Button cutouts indication -->
+  <rect x="260" y="200" width="12" height="40" rx="6" fill="#1f2937" opacity="0.4"/>
+  <rect x="528" y="280" width="12" height="40" rx="6" fill="#1f2937" opacity="0.4"/>
+</svg>

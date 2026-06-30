@@ -1,0 +1,28 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chargerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#be185d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#fce7f3"/>
+  <!-- Main charger body -->
+  <rect x="280" y="120" width="240" height="280" rx="24" fill="url(#chargerGrad)" stroke="#be185d" stroke-width="3"/>
+  <!-- Top glossy area -->
+  <ellipse cx="400" cy="150" rx="100" ry="40" fill="#f472b6" opacity="0.5"/>
+  <!-- USB-C port -->
+  <rect x="360" y="100" width="80" height="40" rx="8" fill="#1f2937" stroke="#be185d" stroke-width="2"/>
+  <rect x="375" y="110" width="50" height="20" fill="#64748b"/>
+  <!-- Prongs area -->
+  <rect x="320" y="380" width="160" height="60" rx="12" fill="#1f2937" stroke="#be185d" stroke-width="2"/>
+  <!-- Left prong -->
+  <rect x="340" y="395" width="20" height="80" rx="6" fill="#64748b" stroke="#475569" stroke-width="1"/>
+  <!-- Right prong -->
+  <rect x="440" y="395" width="20" height="80" rx="6" fill="#64748b" stroke="#475569" stroke-width="1"/>
+  <!-- LED indicator -->
+  <circle cx="400" cy="250" r="12" fill="#22c55e" stroke="#be185d" stroke-width="2"/>
+  <circle cx="400" cy="250" r="8" fill="#86efac" opacity="0.7"/>
+  <!-- Charging animation lines -->
+  <line x1="380" y1="200" x2="420" y2="200" stroke="#fca5a5" stroke-width="2" opacity="0.6"/>
+  <line x1="375" y1="225" x2="425" y2="225" stroke="#fca5a5" stroke-width="2" opacity="0.6"/>
+</svg>
